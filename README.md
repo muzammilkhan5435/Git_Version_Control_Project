@@ -10,3 +10,6 @@ This project demonstrates Git and GitHub operations.
 - Merge Conflict Resolution
 - GitHub Push
 
+## Login Feature
+
+This project includes a user login feature.
