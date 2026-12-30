@@ -1,7 +1,6 @@
 # Git Version Control Project
 
-This project demonstrates Git and GitHub operations.
-
+This project demonstrates Git version control.
 ## Features
 - Git Repository
 - Commits
