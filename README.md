@@ -1,4 +1,5 @@
 # Git Version Control Project
+Project Version: Feature B
 This project demonstrates Git branching and merging.
 ## Features
 - Git Repository
