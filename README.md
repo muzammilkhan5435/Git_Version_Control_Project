@@ -1,5 +1,5 @@
 # Git Version Control Project
-This project demonstrates Git branching and merging.
+This project demonstrates Git version control.
 ## Features
 - Git Repository
 - Commits
